@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/hero.css" />
+    <link rel="stylesheet" href="./css/about.css" />
+    <link rel="stylesheet" href="./css/skills.css" />
+    <link rel="stylesheet" href="./css/portfolio.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-container">
+
+            <div class="logo">Haru</div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="hamburger">
+                ☰
+            </label>
+
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Hi, I'm Haru</h1>
+        <p>Full-Stack Developer | UI Designer | Problem Solver</p>
+        <a href="#portfolio" class="cta-button">View My Work</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=900" alt="Profile">
+                </div>
+
+                <div class="about-content">
+                    <h2>About Me</h2>
+
+                    <p class="lead">
+                        I'm a passionate developer with 3+ years of experience building web applications.
+                    </p>
+
+                    <p>
+                        Specialized in Frontend development with React and Vue. Also experienced in Backend with Node.js and Python.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+
+        <div class="container">
+
+            <h2>My Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>HTML5</span>
+                        <span>95%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress html"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>CSS3</span>
+                        <span>90%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress css"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress js"></div>
+                    </div>
+                </div>
+
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <span>React</span>
+                        <span>80%</span>
+                    </div>
+
+                    <div class="skill-bar">
+                        <div class="skill-progress react"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio-section">
+
+        <div class="container">
+
+            <h2>My Portfolio</h2>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Web</button>
+                <button class="filter-btn">Mobile</button>
+                <button class="filter-btn">Design</button>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <!-- ITEM 1 -->
+                <a href="#lightbox-1" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?1" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>E-Commerce Website</h3>
+                        <p>React + Node.js</p>
+                    </div>
+                </a>
+
+                <!-- ITEM 2 -->
+                <a href="#lightbox-2" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?2" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>Finance Dashboard</h3>
+                        <p>Vue + Firebase</p>
+                    </div>
+                </a>
+
+                <!-- ITEM 3 -->
+                <a href="#lightbox-3" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?3" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>Travel App</h3>
+                        <p>Mobile UI</p>
+                    </div>
+                </a>
+
+                <!-- ITEM 4 -->
+                <a href="#lightbox-4" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?4" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>Restaurant Website</h3>
+                        <p>HTML/CSS</p>
+                    </div>
+                </a>
+
+                <!-- ITEM 5 -->
+                <a href="#lightbox-5" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?5" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>Fitness Mobile App</h3>
+                        <p>Flutter</p>
+                    </div>
+                </a>
+
+                <!-- ITEM 6 -->
+                <a href="#lightbox-6" class="portfolio-item">
+                    <img src="https://picsum.photos/500/400?6" alt="">
+                    <div class="portfolio-overlay">
+                        <h3>Brand Design</h3>
+                        <p>Figma</p>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox-1" class="lightbox">
+        <img src="https://picsum.photos/900/700?1" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <div id="lightbox-2" class="lightbox">
+        <img src="https://picsum.photos/900/700?2" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <div id="lightbox-3" class="lightbox">
+        <img src="https://picsum.photos/900/700?3" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <div id="lightbox-4" class="lightbox">
+        <img src="https://picsum.photos/900/700?4" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <div id="lightbox-5" class="lightbox">
+        <img src="https://picsum.photos/900/700?5" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <div id="lightbox-6" class="lightbox">
+        <img src="https://picsum.photos/900/700?6" alt="">
+        <a href="#" class="lightbox-close">&times;</a>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+
+        <div class="container">
+
+            <h2>Get In Touch</h2>
+
+            <div class="contact-wrapper">
+
+                <div class="contact-info">
+
+                    <h3>Contact Information</h3>
+
+                    <p>
+                        Feel free to reach out. I'm always open to discussing new projects.
+                    </p>
+
+                    <div class="info-item">
+                        <span>📧</span>
+                        <span>haru@example.com</span>
+                    </div>
+
+                    <div class="info-item">
+                        <span>📍</span>
+                        <span>Hanoi, Vietnam</span>
+                    </div>
+
+                </div>
+
+                <form class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-logo">
+                    Haru
+                </div>
+
+                <p class="footer-tagline">
+                    Building digital experiences
+                </p>
+
+                <div class="social-links">
+                    <a href="#" class="social-link">G</a>
+                    <a href="#" class="social-link">L</a>
+                    <a href="#" class="social-link">@</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Haru. All rights reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>
